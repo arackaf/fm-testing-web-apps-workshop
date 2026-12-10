@@ -7,6 +7,7 @@
   },
   "scripts": {
     "dev": "vite dev --port 3000",
+    "dev-msw": "VITE_MSW=true vite dev --port 3000",
     "build": "vite build",
     "preview": "vite preview",
     "test": "vitest run",
@@ -85,6 +86,7 @@
     "@types/react-dom": "^19.2.0",
     "@vitejs/plugin-react": "^5.0.4",
     "jsdom": "^27.0.0",
+    "msw": "^3.0.8",
     "shadcn": "^3.8.5",
     "tw-animate-css": "^1.4.0",
     "typescript": "^5.7.2",
@@ -95,6 +97,11 @@
   "intent": {
     "skills": [
       "*"
+    ]
+  },
+  "msw": {
+    "workerDirectory": [
+      "public"
     ]
   }
 }
