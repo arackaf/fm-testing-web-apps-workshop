@@ -39,6 +39,8 @@ describe("CreateExercise", () => {
 
     fireEvent.change(screen.getByPlaceholderText("Exercise name"), { target: { value: "Bench Press" } });
     fireEvent.click(screen.getByRole("button", { name: "Save" }));
+
+    expect(await screen.findByText("Exercise created")).toBeTruthy();
   });
 
   it("calls saveExercise", async () => {
