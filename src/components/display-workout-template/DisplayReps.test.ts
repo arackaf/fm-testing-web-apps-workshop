@@ -1,7 +1,6 @@
 import type {
   Exercise,
   TemplateSegmentWithExercises,
-  WorkoutTemplateSegmentExerciseState,
 } from "@/data/workout-templates/workout-state";
 import { describe, expect, test } from "vitest";
 import { getDisplayReps } from "./DisplayReps";
