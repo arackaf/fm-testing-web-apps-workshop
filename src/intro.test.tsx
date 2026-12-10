@@ -16,6 +16,8 @@ import { add, divide } from "./math";
       u	Update failed snapshots
       h	Display help
       q	Quit watch mode
+
+  TODO: show file filtering in watch mode
 */
 
 describe("Intro", () => {
