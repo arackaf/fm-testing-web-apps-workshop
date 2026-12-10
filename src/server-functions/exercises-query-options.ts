@@ -15,7 +15,8 @@ export const exercisesQueryOptions = () =>
 export const exercisesSearchQueryOptions = (search: string) =>
   queryOptions({
     queryKey: ["exercises", "search", search],
-    queryFn: () => {
+    queryFn: async () => {
+      await new Promise(res => setTimeout(res));
       return searchExercisesServerFn({ data: { search } });
     },
     staleTime: 1000 * 60 * 5,
